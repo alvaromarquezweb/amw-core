@@ -1,0 +1,545 @@
+/* ─────────────────────────────────────────
+   AMW Core - shared panel styles
+   Enqueued only on AMW screens. Everything is
+   scoped to .amw-core-wrap. Styles used by a
+   single plugin stay in that plugin.
+───────────────────────────────────────── */
+
+/* ── Brand header ── */
+.amw-core-wrap .amw-core-header {
+	display: flex;
+	align-items: center;
+	gap: 16px;
+	margin: 8px 0 10px;
+}
+.amw-core-wrap .amw-core-chip {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	width: 48px;
+	height: 48px;
+	background: #0a0a0a;
+	border-radius: 12px;
+	flex: 0 0 auto;
+	text-decoration: none;
+	transition: background-color .15s ease;
+}
+.amw-core-wrap .amw-core-chip:hover {
+	background: #222;
+}
+.amw-core-wrap .amw-core-chip:focus-visible {
+	outline: 2px solid #2271b1;
+	outline-offset: 2px;
+}
+.amw-core-wrap .amw-core-chip svg {
+	height: 34px;
+	width: auto;
+	display: block;
+}
+/* Title and version in one flex line, so the text sits centered next to the logo. */
+.amw-core-wrap .amw-core-title h1 {
+	display: flex;
+	align-items: baseline;
+	gap: 8px;
+	margin: 0;
+	padding: 0;
+	line-height: 1;
+}
+.amw-core-wrap .amw-core-ver {
+	font-size: 12px;
+	font-weight: 400;
+	color: #646970;
+}
+.amw-core-wrap .amw-core-bar {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	justify-content: flex-end;
+	gap: 8px 16px;
+	margin: 0 0 0 auto;
+}
+
+/* ── Vertical tabs ── */
+.amw-core-wrap .amw-core-layout {
+	display: flex;
+	align-items: flex-start;
+	gap: 20px;
+}
+.amw-core-wrap .amw-core-content {
+	flex: 1 1 auto;
+	min-width: 0;
+}
+.amw-core-wrap .amw-core-tabs.nav-tab-wrapper {
+	position: sticky;
+	top: 42px;
+	flex: 0 0 190px;
+	display: flex;
+	flex-direction: column;
+	gap: 2px;
+	margin: 0;
+	padding: 0;
+	border-bottom: 0;
+}
+.amw-core-wrap .amw-core-tabs .nav-tab {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	float: none;
+	margin: 0;
+	padding: 8px 12px;
+	border: 0;
+	border-left: 3px solid transparent;
+	border-radius: 0;
+	background: transparent;
+	color: #2c3338;
+	font-size: 13px;
+	line-height: 1.4;
+}
+.amw-core-wrap .amw-core-tabs .nav-tab:hover,
+.amw-core-wrap .amw-core-tabs .nav-tab:focus {
+	background: #fff;
+	color: #135e96;
+}
+.amw-core-wrap .amw-core-tabs .nav-tab-active,
+.amw-core-wrap .amw-core-tabs .nav-tab-active:hover,
+.amw-core-wrap .amw-core-tabs .nav-tab-active:focus {
+	border-left-color: #2271b1;
+	background: #fff;
+	color: #1d2327;
+	font-weight: 600;
+}
+
+/* ── Panels ──
+   Spacing: heading, 6px, intro, 12px, card. Sections are 24px apart. */
+.amw-core-wrap .amw-core-panel {
+	display: none;
+	padding-bottom: 8px;
+}
+.amw-core-wrap .amw-core-panel.amw-core-active {
+	display: block;
+}
+.amw-core-wrap .amw-core-panel > h2 {
+	margin: 24px 0 6px;
+	font-size: 15px;
+	line-height: 1.3;
+}
+.amw-core-wrap .amw-core-panel > h2:first-child {
+	margin-top: 0;
+}
+.amw-core-wrap .amw-core-panel > .amw-core-intro,
+.amw-core-wrap .amw-core-panel > p.description {
+	margin: 0 0 12px;
+	font-size: 13px;
+	line-height: 1.5;
+}
+
+/* ── Option cards: form tables as a responsive grid ── */
+.amw-core-wrap .form-table {
+	display: block;
+	width: auto;
+	margin: 0;
+}
+.amw-core-wrap .form-table tbody {
+	display: grid;
+	width: auto;
+	margin: 0;
+	grid-template-columns: repeat(auto-fill, minmax(min(100%, 340px), 1fr));
+	gap: 0 28px;
+}
+.amw-core-wrap .amw-core-content .form-table {
+	padding: 8px 18px;
+	background: #fff;
+	border: 1px solid #dcdcde;
+	border-radius: 6px;
+}
+.amw-core-wrap .amw-core-panel > h2 + .form-table {
+	margin-top: 10px;
+}
+.amw-core-wrap .form-table tr {
+	display: block;
+	padding: 7px 0;
+}
+.amw-core-wrap .form-table tr:not(.amw-core-row-bool) {
+	grid-column: 1 / -1;
+}
+.amw-core-wrap .form-table th {
+	display: block;
+	width: auto;
+	padding: 0 0 4px;
+	font-size: 13px;
+}
+.amw-core-wrap .form-table td {
+	display: block;
+	margin: 0;
+	padding: 0;
+}
+.amw-core-wrap .form-table tr.amw-core-row-bool th {
+	display: none;
+}
+.amw-core-wrap .form-table .description {
+	font-size: 12px;
+	line-height: 1.45;
+}
+.amw-core-wrap .amw-core-row-bool label {
+	display: flex;
+	align-items: flex-start;
+	gap: 8px;
+	min-height: 24px;
+	font-size: 13px;
+	font-weight: 500;
+	line-height: 1.4;
+	cursor: pointer;
+}
+.amw-core-wrap .amw-core-row-bool input[type="checkbox"] {
+	flex: 0 0 auto;
+	margin: 1px 0 0;
+}
+.amw-core-wrap .amw-core-row-bool .description {
+	margin: 2px 0 0 26px;
+	color: #50575e;
+}
+
+/* ── Controls ── */
+.amw-core-wrap [hidden] {
+	display: none !important;
+}
+.amw-core-wrap select,
+.amw-core-wrap input[type="text"],
+.amw-core-wrap input[type="url"],
+.amw-core-wrap input[type="email"],
+.amw-core-wrap input[type="password"],
+.amw-core-wrap input[type="number"],
+.amw-core-wrap input[type="search"] {
+	box-sizing: border-box;
+	min-height: 36px;
+	margin: 0;
+	padding: 0 10px;
+	border-radius: 6px;
+	font-size: 13px;
+	line-height: 1.4;
+	vertical-align: middle;
+}
+.amw-core-wrap select:not([multiple]) {
+	padding-right: 30px;
+}
+.amw-core-wrap textarea {
+	box-sizing: border-box;
+	padding: 8px 10px;
+	border-radius: 6px;
+	font-size: 13px;
+	line-height: 1.5;
+}
+.amw-core-wrap input.small-text {
+	width: 76px;
+}
+
+/* ── Buttons ── */
+.amw-core-wrap .button:not(.wp-color-result) {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	gap: 6px;
+	box-sizing: border-box;
+	min-height: 36px;
+	margin: 0;
+	padding: 0 14px;
+	border-radius: 6px;
+	font-size: 13px;
+	line-height: 1.2;
+	vertical-align: middle;
+}
+.amw-core-wrap .button .dashicons {
+	flex: 0 0 18px;
+	width: 18px;
+	height: 18px;
+	margin: 0;
+	font-size: 18px;
+	line-height: 18px;
+}
+.amw-core-wrap .button.amw-core-btn-danger {
+	border-color: #b32d2e;
+	color: #b32d2e;
+}
+.amw-core-wrap .button.amw-core-btn-danger:hover,
+.amw-core-wrap .button.amw-core-btn-danger:focus {
+	border-color: #8a2424;
+	background: #fcf0f1;
+	color: #8a2424;
+}
+.amw-core-wrap .wp-picker-container .wp-color-result.button {
+	min-height: 36px;
+	height: 36px;
+	margin: 0 6px 0 0;
+	border-radius: 6px;
+}
+.amw-core-wrap .wp-picker-container .wp-color-result-text {
+	line-height: 34px;
+}
+.amw-core-wrap .wp-picker-container input.wp-color-picker {
+	width: 88px;
+}
+
+/* ── Cards (dashboard and tools) ── */
+.amw-core-wrap .amw-core-cards {
+	display: grid;
+	grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr));
+	gap: 16px;
+	margin-top: 10px;
+}
+.amw-core-wrap .amw-core-card {
+	box-sizing: border-box;
+	display: flex;
+	flex-direction: column;
+	gap: 6px;
+	padding: 16px 18px;
+	border: 1px solid #dcdcde;
+	border-radius: 6px;
+	background: #fff;
+}
+.amw-core-wrap .amw-core-card h2,
+.amw-core-wrap .amw-core-card h3 {
+	display: flex;
+	align-items: center;
+	gap: 8px;
+	margin: 0;
+	font-size: 14px;
+}
+.amw-core-wrap .amw-core-card .description {
+	flex: 1 1 auto;
+	margin: 0 0 8px;
+}
+.amw-core-wrap .amw-core-actions {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 8px;
+	margin: 0;
+}
+.amw-core-wrap .amw-core-section {
+	margin: 24px 0 0;
+}
+.amw-core-wrap .amw-core-others {
+	margin: 16px 0 0;
+	color: #646970;
+	font-size: 12px;
+}
+
+/* ── Save bar, pinned to the bottom of the content area ── */
+.amw-core-wrap {
+	padding-bottom: 72px;
+}
+.amw-core-wrap .amw-core-submit {
+	position: fixed;
+	right: 0;
+	bottom: 0;
+	left: 160px;
+	z-index: 99;
+	padding: 10px 20px;
+	background: #fff;
+	border-top: 1px solid #c3c4c7;
+	box-shadow: 0 -2px 8px rgba(0, 0, 0, .06);
+}
+body.folded .amw-core-wrap .amw-core-submit {
+	left: 36px;
+}
+body.rtl .amw-core-wrap .amw-core-submit {
+	right: 160px;
+	left: 0;
+}
+body.rtl.folded .amw-core-wrap .amw-core-submit {
+	right: 36px;
+}
+.amw-core-wrap .amw-core-submit p.submit {
+	margin: 0;
+	padding: 0;
+}
+/* For tabs with nothing to save. */
+.amw-core-wrap.amw-core-nosave {
+	padding-bottom: 0;
+}
+.amw-core-wrap.amw-core-nosave .amw-core-submit {
+	display: none;
+}
+
+/* ── Responsive ── */
+@media (max-width: 960px) {
+	.amw-core-wrap .amw-core-header {
+		flex-wrap: wrap;
+	}
+	.amw-core-wrap .amw-core-bar {
+		flex: 1 1 100%;
+		justify-content: flex-start;
+		margin-left: 0;
+	}
+	.auto-fold .amw-core-wrap .amw-core-submit {
+		left: 36px;
+	}
+}
+@media (max-width: 782px) {
+	.amw-core-wrap .amw-core-layout {
+		display: block;
+	}
+	.amw-core-wrap .amw-core-tabs.nav-tab-wrapper {
+		position: static;
+		flex-direction: row;
+		flex-wrap: wrap;
+		margin-bottom: 12px;
+	}
+	.amw-core-wrap .amw-core-tabs .nav-tab {
+		border-left: 0;
+		border-bottom: 3px solid transparent;
+	}
+	.amw-core-wrap .amw-core-tabs .nav-tab-active,
+	.amw-core-wrap .amw-core-tabs .nav-tab-active:hover,
+	.amw-core-wrap .amw-core-tabs .nav-tab-active:focus {
+		border-bottom-color: #2271b1;
+	}
+	.auto-fold .amw-core-wrap .amw-core-submit,
+	body.folded .amw-core-wrap .amw-core-submit {
+		left: 0;
+	}
+}
+
+/* Settings export and import */
+.amw-core-wrap .amw-core-transfer {
+	display: flex;
+	flex: 1 1 auto;
+	flex-direction: column;
+	gap: 10px;
+}
+
+/* In these two cards the form takes the free height, so both buttons line up. */
+.amw-core-wrap .amw-core-card .amw-core-intro-short {
+	flex: 0 0 auto;
+}
+
+.amw-core-wrap .amw-core-transfer .amw-core-actions {
+	margin-top: auto;
+	padding-top: 4px;
+}
+
+.amw-core-wrap .amw-core-choices {
+	margin: 0;
+	padding: 0;
+	list-style: none;
+	border: 1px solid #dcdcde;
+	border-radius: 6px;
+}
+
+.amw-core-wrap .amw-core-choices li {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 8px;
+	margin: 0;
+	padding: 8px 10px;
+}
+
+.amw-core-wrap .amw-core-choices li + li {
+	border-top: 1px solid #f0f0f1;
+}
+
+.amw-core-wrap .amw-core-choices label {
+	flex: 1 1 auto;
+}
+
+/* File picker: the input is visually hidden and its label is the control. */
+.amw-core-wrap .amw-core-drop {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	gap: 8px;
+	min-height: 64px;
+	padding: 12px;
+	border: 1px dashed #c3c4c7;
+	border-radius: 6px;
+	background: #f6f7f7;
+	color: var(--wp-admin-theme-color, #2271b1);
+	text-align: center;
+	cursor: pointer;
+}
+
+.amw-core-wrap .amw-core-drop:hover {
+	border-color: var(--wp-admin-theme-color, #2271b1);
+	background: #fff;
+}
+
+.amw-core-wrap .amw-core-file:focus + .amw-core-drop {
+	outline: 2px solid var(--wp-admin-theme-color, #2271b1);
+	outline-offset: 1px;
+}
+
+.amw-core-wrap .amw-core-drop.amw-core-has-file {
+	border-style: solid;
+	border-color: var(--wp-admin-theme-color, #2271b1);
+	background: #fff;
+	color: #1d2327;
+}
+
+.amw-core-wrap .amw-core-file-name {
+	min-width: 0;
+	overflow-wrap: anywhere;
+}
+
+.amw-core-wrap .amw-core-paste summary {
+	color: var(--wp-admin-theme-color, #2271b1);
+	cursor: pointer;
+}
+
+.amw-core-wrap .amw-core-paste textarea {
+	margin-top: 8px;
+}
+
+/* Help "?" and its tooltip. */
+.amw-core-wrap .amw-core-help-wrap {
+	position: relative;
+	display: inline-flex;
+}
+
+.amw-core-wrap .amw-core-help {
+	display: inline-flex;
+	padding: 0;
+	border: 0;
+	border-radius: 50%;
+	background: none;
+	color: #787c82;
+	cursor: help;
+}
+
+.amw-core-wrap .amw-core-help .dashicons {
+	width: 18px;
+	height: 18px;
+	font-size: 18px;
+}
+
+.amw-core-wrap .amw-core-help:hover,
+.amw-core-wrap .amw-core-help:focus {
+	color: var(--wp-admin-theme-color, #2271b1);
+}
+
+.amw-core-wrap .amw-core-help:focus-visible {
+	outline: 2px solid var(--wp-admin-theme-color, #2271b1);
+	outline-offset: 1px;
+}
+
+.amw-core-wrap .amw-core-tip {
+	position: absolute;
+	right: -8px;
+	bottom: calc(100% + 8px);
+	z-index: 100;
+	display: none;
+	box-sizing: border-box;
+	width: 240px;
+	padding: 8px 10px;
+	border-radius: 6px;
+	background: #1d2327;
+	color: #fff;
+	font-size: 12px;
+	line-height: 1.45;
+	text-align: left;
+}
+
+.amw-core-wrap .amw-core-help-wrap:hover .amw-core-tip,
+.amw-core-wrap .amw-core-help:focus + .amw-core-tip {
+	display: block;
+}

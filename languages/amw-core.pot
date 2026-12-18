@@ -1,0 +1,99 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: AMW Core\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Domain: amw-core\n"
+
+#: includes/admin.php:65
+#: includes/admin.php:179
+msgid "Dashboard"
+msgstr ""
+
+#: includes/hub.php:66
+msgid "Open panel"
+msgstr ""
+
+#: includes/hub.php:75
+msgid "No AMW plugin is connected yet."
+msgstr ""
+
+#: includes/hub.php:84
+#, php-format
+msgid "%s is active but not yet connected to AMW Core."
+msgstr ""
+
+#: includes/hub.php:86
+#, php-format
+msgid "%s is not installed or not active."
+msgstr ""
+
+#: amw-core.php
+msgid "Shared base for the AMW plugins: the AMW admin menu, its dashboard, the common header and the panel styles."
+msgstr ""
+
+#: includes/transfer.php
+msgid "You are not allowed to do this."
+msgstr ""
+
+#: includes/transfer.php
+msgid "Export"
+msgstr ""
+
+#: includes/transfer.php
+msgid "Download .json"
+msgstr ""
+
+#: includes/transfer.php
+msgid "Import"
+msgstr ""
+
+#: includes/transfer.php
+msgid "Import settings"
+msgstr ""
+
+#: includes/transfer.php
+msgid "Choose at least one plugin to export."
+msgstr ""
+
+#: includes/transfer.php
+msgid "Could not import: this is not an AMW settings file."
+msgstr ""
+
+#: includes/transfer.php
+msgid "Settings imported: %s."
+msgstr ""
+
+#: includes/transfer.php
+msgid "Not imported because the settings are not valid: %s."
+msgstr ""
+
+#: includes/transfer.php
+msgid "Skipped because the plugin is not active: %s."
+msgstr ""
+
+#: includes/transfer.php
+msgid "Export and import settings"
+msgstr ""
+
+#: includes/transfer.php
+msgid "Downloads a single JSON file with the settings of the plugins you choose."
+msgstr ""
+
+#: includes/transfer.php
+msgid "Overwrites the settings of the plugins included in the file."
+msgstr ""
+
+#: includes/transfer.php
+msgid "Help: %s"
+msgstr ""
+
+#: includes/transfer.php
+msgid "Or paste the JSON"
+msgstr ""
+
+#: includes/transfer.php
+msgid "Choose a .json file"
+msgstr ""

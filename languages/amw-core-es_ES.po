@@ -1,0 +1,100 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: AMW Core\n"
+"Language: es_ES\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Domain: amw-core\n"
+
+#: includes/admin.php:65
+#: includes/admin.php:179
+msgid "Dashboard"
+msgstr "Panel"
+
+#: includes/hub.php:66
+msgid "Open panel"
+msgstr "Abrir panel"
+
+#: includes/hub.php:75
+msgid "No AMW plugin is connected yet."
+msgstr "Todavía no hay ningún plugin AMW conectado."
+
+#: includes/hub.php:84
+#, php-format
+msgid "%s is active but not yet connected to AMW Core."
+msgstr "%s está activo pero todavía no está conectado a AMW Core."
+
+#: includes/hub.php:86
+#, php-format
+msgid "%s is not installed or not active."
+msgstr "%s no está instalado o no está activo."
+
+#: amw-core.php
+msgid "Shared base for the AMW plugins: the AMW admin menu, its dashboard, the common header and the panel styles."
+msgstr "Base común de los plugins AMW: el menú AMW del administrador, su panel, la cabecera compartida y los estilos de los paneles."
+
+#: includes/transfer.php
+msgid "You are not allowed to do this."
+msgstr "No tienes permiso para hacer esto."
+
+#: includes/transfer.php
+msgid "Export"
+msgstr "Exportar"
+
+#: includes/transfer.php
+msgid "Download .json"
+msgstr "Descargar .json"
+
+#: includes/transfer.php
+msgid "Import"
+msgstr "Importar"
+
+#: includes/transfer.php
+msgid "Import settings"
+msgstr "Importar ajustes"
+
+#: includes/transfer.php
+msgid "Choose at least one plugin to export."
+msgstr "Elige al menos un plugin para exportar."
+
+#: includes/transfer.php
+msgid "Could not import: this is not an AMW settings file."
+msgstr "No se pudo importar: no es un archivo de ajustes de AMW."
+
+#: includes/transfer.php
+msgid "Settings imported: %s."
+msgstr "Ajustes importados: %s."
+
+#: includes/transfer.php
+msgid "Not imported because the settings are not valid: %s."
+msgstr "No importados porque los ajustes no son válidos: %s."
+
+#: includes/transfer.php
+msgid "Skipped because the plugin is not active: %s."
+msgstr "Omitidos porque el plugin no está activo: %s."
+
+#: includes/transfer.php
+msgid "Export and import settings"
+msgstr "Exportar e importar ajustes"
+
+#: includes/transfer.php
+msgid "Downloads a single JSON file with the settings of the plugins you choose."
+msgstr "Descarga un único archivo JSON con los ajustes de los plugins que elijas."
+
+#: includes/transfer.php
+msgid "Overwrites the settings of the plugins included in the file."
+msgstr "Sobrescribe los ajustes de los plugins incluidos en el archivo."
+
+#: includes/transfer.php
+msgid "Help: %s"
+msgstr "Ayuda: %s"
+
+#: includes/transfer.php
+msgid "Or paste the JSON"
+msgstr "O pega el JSON"
+
+#: includes/transfer.php
+msgid "Choose a .json file"
+msgstr "Elegir archivo .json"
